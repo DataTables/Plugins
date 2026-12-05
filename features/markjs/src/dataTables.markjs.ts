@@ -4,7 +4,8 @@
  * It can sometimes be useful to get a visual indication of where search terms
  * are in a result set, which is exactly that this library does! It uses
  * [Mark.js](https://markjs.io/) to highlight search terms, updating on each
- * draw as required.
+ * draw as required. Column searches, including ColumnControl's search, are
+ * highlighted in their column, and global search terms in child rows.
  *
  * To enable, make sure you load Mark.js on your page (as well as this plug-in)
  * and then add `mark: true` to your DataTables initialisation.
@@ -45,7 +46,6 @@ class MarkDataTables {
 	private intervalThreshold: number;
 	private intervalMs: number;
 	private _mark: any;
-	private _columnMarks: any[] = [];
 
 	constructor(dt: Api, options: any) {
 		if (!window.Mark) {
@@ -69,7 +69,8 @@ class MarkDataTables {
 			'draw.dt.dth ' +
 			'column-visibility.dt.dth ' +
 			'column-reorder.dt.dth ' +
-			'responsive-display.dt.dth';
+			'responsive-display.dt.dth ' +
+			'childRow.dt.dth';
 
 		this._dt.on(ev, () => {
 			const rows = this._dt
@@ -98,6 +99,37 @@ class MarkDataTables {
 		this._performMark();
 	}
 
+	/**
+	 * The search terms for a column: its column().search() plus any fixed
+	 * searches applied to it (e.g. ColumnControl's search, which uses the
+	 * `dtcc` fixed search). Fixed searches given as functions can't be
+	 * highlighted, so they are skipped.
+	 */
+	private _columnTerms(colIndex: number): Array<string | RegExp> {
+		const column = this._dt.column(colIndex);
+		const terms: Array<string | RegExp> = [];
+		const search = column.search();
+
+		if (search) {
+			terms.push(search);
+		}
+
+		const names: string[] = column.search.fixed().toArray();
+
+		names.forEach(name => {
+			const fixed = column.search.fixed(name);
+
+			if (
+				(typeof fixed === 'string' && fixed) ||
+				fixed instanceof RegExp
+			) {
+				terms.push(fixed);
+			}
+		});
+
+		return terms;
+	}
+
 	private _performMark() {
 		const globalSearch = this._dt.search();
 
@@ -122,21 +154,19 @@ class MarkDataTables {
 					})
 					.nodes()
 					.each((nodes, colIndex) => {
-						// Remove any previous highlights from the column
-						if (this._columnMarks[colIndex]) {
-							this._columnMarks[colIndex].unmark();
-						}
+						const terms = this._columnTerms(colIndex);
 
-						const columnSearch = this._dt.column(colIndex).search();
+						if (terms.length) {
+							const mark = new window.Mark(nodes);
 
-						if (columnSearch) {
-							this._columnMarks[colIndex] = new window.Mark(
-								nodes
-							);
-							this._columnMarks[colIndex].mark(
-								columnSearch,
-								this.options
-							);
+							terms.forEach(term => {
+								if (term instanceof RegExp) {
+									mark.markRegExp(term, this.options);
+								}
+								else {
+									mark.mark(term, this.options);
+								}
+							});
 						}
 					});
 			}

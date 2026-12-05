@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example table-type="html" order="2">
+
+<css lib="datatables columncontrol" />
+<js lib="//cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js"/>
+<js lib="datatables columncontrol feature-markjs">
+<![CDATA[
+new DataTable('#example', {
+	columnControl: [
+		{
+			target: 0,
+			content: ['order']
+		},
+		{
+			target: 1,
+			content: ['search']
+		}
+	],
+	mark: true,
+	ordering: {
+		indicators: false
+	}
+});
+]]>
+</js>
+
+<title lib="Mark.js">ColumnControl</title>
+
+<info><![CDATA[
+
+Column searches are highlighted in their own column. That includes the search inputs from [ColumnControl](/extensions/columncontrol), as shown here, as well as `-api column().search()`.
+
+ColumnControl's _Contains_ search is highlighted. Its other search options (_Equals_, _Starts_, _Ends_, etc.) are applied as functions, which can't be highlighted.
+
+]]></info>
+
+</dt-example>
