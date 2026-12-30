@@ -1,0 +1,32 @@
+{
+	"name": "datatables.net-datatype-ipaddress",
+	"version": "1.0.0",
+	"description": "DataTables data type: IP addresses",
+    "main": "dist/dataTables.ipaddress.js",
+    "module": "dist/dataTables.ipaddress.mjs",
+    "style": "dist/dataTables.ipaddress.css",
+    "types": "dist/dataTables.ipaddress.d.ts",
+    "files": [
+        "dist/*.css",
+        "dist/*.js",
+        "dist/*.mjs",
+        "dist/*.d.ts"
+    ],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DataTables/Plugins.git"
+	},
+	"keywords": [
+		"DataTables",
+		"plugins"
+	],
+	"author": "SpryMedia Ltd",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://datatables.net/forums"
+	},
+	"homepage": "https://datatables.net",
+	"dependencies": {
+		"datatables.net": "^3.0.0-0"
+	}
+}

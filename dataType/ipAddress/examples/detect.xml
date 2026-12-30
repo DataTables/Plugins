@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="1" table-type="empty">
+
+<title>Detection</title>
+
+<css lib="datatables"/>
+<js lib="datatables datatype-ipAddress">
+<![CDATA[
+
+const serverDataStrings = [
+	{ server: 'fra-web-01',    location: 'Frankfurt',     ipv4: '10.0.0.10',     ipv6: '2001:db8:1::10' },
+	{ server: 'fra-db-01',     location: 'Frankfurt',     ipv4: '10.0.0.2',      ipv6: '2001:db8:1::2' },
+	{ server: 'hel-edge-01',   location: 'Helsinki',      ipv4: '',              ipv6: '2001:db8:2::1' },
+	{ server: 'hel-app-02',    location: 'Helsinki',      ipv4: '172.16.0.100',  ipv6: '2001:db8:2::a' },
+	{ server: 'lon-web-01',    location: 'London',        ipv4: '192.168.1.20',  ipv6: '2001:db8:10::5' },
+	{ server: 'lon-api-02',    location: 'London',        ipv4: '192.168.1.3',   ipv6: '2001:db8:10::1f' },
+	{ server: 'nyc-worker-01', location: 'New York',      ipv4: '',              ipv6: '2001:db8:ff::1' },
+	{ server: 'nyc-cache-01',  location: 'New York',      ipv4: '198.51.100.42', ipv6: '2001:db8:ff::100' },
+	{ server: 'sfo-db-01',     location: 'San Francisco', ipv4: '203.0.113.5',   ipv6: '2001:db8:200::b' },
+	{ server: 'sfo-edge-02',   location: 'San Francisco', ipv4: '',              ipv6: '2001:db8:200::2a' }
+];
+
+new DataTable('#example', {
+	data: serverDataStrings,
+	columns: [
+		{ data: 'server',   title: 'Server' },
+		{ data: 'location', title: 'Data Center' },
+		{ data: 'ipv4',     title: 'IPv4' },
+		{ data: 'ipv6',     title: 'IPv6' }
+	]
+});
+
+]]>
+</js>
+<info><![CDATA[
+
+This example demonstrates a DataTable being used with the IP Address data type plug-in, which provides DataTables with the ability to automatically detect IP address data (IPv4 and IPv6).
+
+In this case, the source data contains IP addresses which are already formatted. DataTables will see that and provide correct ordering and filtering operations for the the data.
+
+]]></info>
+
+</dt-example>

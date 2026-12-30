@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="2" table-type="empty">
+
+<title>Rendering</title>
+
+<css lib="datatables"/>
+<js lib="datatables datatype-ipAddress">
+<![CDATA[
+
+const serverDataNumeric = [
+	{ server: 'fra-web-01',    location: 'Frankfurt',     ipv4: 167772170,  ipv6: 0x20010db8000100000000000000000010n },
+	{ server: 'fra-db-01',     location: 'Frankfurt',     ipv4: 167772162,  ipv6: 0x20010db8000100000000000000000002n },
+	{ server: 'hel-edge-01',   location: 'Helsinki',      ipv4: null,       ipv6: 0x20010db8000200000000000000000001n },
+	{ server: 'hel-app-02',    location: 'Helsinki',      ipv4: 2886729828, ipv6: 0x20010db800020000000000000000000an },
+	{ server: 'lon-web-01',    location: 'London',        ipv4: 3232235796, ipv6: 0x20010db8001000000000000000000005n },
+	{ server: 'lon-api-02',    location: 'London',        ipv4: 3232235779, ipv6: 0x20010db800100000000000000000001fn },
+	{ server: 'nyc-worker-01', location: 'New York',      ipv4: null,       ipv6: 0x20010db800ff00000000000000000001n },
+	{ server: 'nyc-cache-01',  location: 'New York',      ipv4: 3325256746, ipv6: 0x20010db800ff00000000000000000100n },
+	{ server: 'sfo-db-01',     location: 'San Francisco', ipv4: 3405803781, ipv6: 0x20010db802000000000000000000000bn },
+	{ server: 'sfo-edge-02',   location: 'San Francisco', ipv4: null,       ipv6: 0x20010db802000000000000000000002an }
+];
+
+new DataTable('#example', {
+	data: serverDataNumeric,
+	columns: [
+		{ data: 'server',   title: 'Server' },
+		{ data: 'location', title: 'Data Center' },
+		{ data: 'ipv4',     title: 'IPv4', render: DataTable.render.ipAddress() },
+		{ data: 'ipv6',     title: 'IPv6', render: DataTable.render.ipAddress() }
+	]
+});
+
+]]>
+</js>
+<info><![CDATA[
+
+This example demonstrates the `DataTable.render.ipAddress()` rendering function that is made available by the IP Address data type plugin for DataTables. It will take `Number`s for IPv4 and `BitInt`s for IPv6, rendering them in the standard form. The resulting data is sortable and searchable.
+
+]]></info>
+
+</dt-example>

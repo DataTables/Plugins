@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="0" table-type="empty">
+
+<title>IP addresses</title>
+
+<js lib="datatables"/>
+<info><![CDATA[
+
+The IP Address data type plug-in provides DataTables with the ability to operate correctly with IP address data (IPv4 and IPv6), providing ordering, search and rendering options.
+
+]]></info>
+
+</dt-example>
