@@ -60,13 +60,13 @@
         "seconds": "Sekonda",
         "unknown": "-",
         "weekdays": {
-            "0": "E hëne",
-            "1": "E martë",
-            "2": "E mërkurë",
-            "3": "E enjte",
-            "4": "E premte",
-            "5": "E shtunë",
-            "6": "E diel"
+            "0": "Die",
+            "1": "Hën",
+            "2": "Mar",
+            "3": "Mër",
+            "4": "Enj",
+            "5": "Pre",
+            "6": "Sht"
         }
     },
     "decimal": "",

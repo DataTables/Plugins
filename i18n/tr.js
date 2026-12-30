@@ -119,13 +119,13 @@
         "seconds": "Saniye",
         "unknown": "Bilinmeyen",
         "weekdays": {
-            "0": "Pzt",
-            "1": "Sal",
-            "2": "Çar",
-            "3": "Per",
-            "4": "Cum",
-            "5": "Cmt",
-            "6": "Paz"
+            "0": "Paz",
+            "1": "Pzt",
+            "2": "Sal",
+            "3": "Çar",
+            "4": "Per",
+            "5": "Cum",
+            "6": "Cmt"
         }
     },
     "decimal": "",

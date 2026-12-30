@@ -72,13 +72,13 @@
         "seconds": "Sekundės",
         "unknown": "nežinomas",
         "weekdays": {
-            "0": "Pr",
-            "1": "An",
-            "2": "Tre",
-            "3": "Kt",
-            "4": "Pn",
-            "5": "Št",
-            "6": "Sk"
+            "0": "Sek",
+            "1": "Pir",
+            "2": "Ant",
+            "3": "Tre",
+            "4": "Ket",
+            "5": "Pen",
+            "6": "Šeš"
         }
     },
     "decimal": "",

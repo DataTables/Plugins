@@ -59,13 +59,13 @@
         "seconds": "Detik",
         "unknown": "Ora dikenal",
         "weekdays": {
-            "0": "Senen",
-            "1": "Seloso",
-            "2": "Rebo",
-            "3": "Kemis",
-            "4": "Jemuah",
-            "5": "Setu",
-            "6": "Ngaad"
+            "0": "Min",
+            "1": "Sen",
+            "2": "Sel",
+            "3": "Reb",
+            "4": "Kem",
+            "5": "Jem",
+            "6": "Sep"
         }
     },
     "decimal": "",

@@ -18,13 +18,13 @@ export default {
         "previous": "Öňki",
         "seconds": "sekund",
         "weekdays": {
-            "0": "Du",
-            "1": "Si",
-            "2": "Çar",
-            "3": "Pen",
-            "4": "Anna",
-            "5": "Şen",
-            "6": "Ýek"
+            "0": "Ýek",
+            "1": "Duş",
+            "2": "Siş",
+            "3": "Çar",
+            "4": "Pen",
+            "5": "Ann",
+            "6": "Şen"
         }
     },
     "decimal": "",

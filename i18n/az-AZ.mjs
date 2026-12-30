@@ -68,11 +68,13 @@ export default {
         "seconds": "Saniyə",
         "unknown": "Naməlum",
         "weekdays": {
-            "0": "B.",
-            "1": "B.e.",
-            "4": "C.a.",
-            "5": "C.",
-            "6": "Ş."
+            "0": "Baz",
+            "1": "BzE",
+            "2": "ÇAx",
+            "3": "Çər",
+            "4": "CAx",
+            "5": "Cüm",
+            "6": "Şən"
         }
     },
     "decimal": "",

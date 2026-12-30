@@ -59,13 +59,13 @@ export default {
         "seconds": "Sekunde",
         "unknown": "-",
         "weekdays": {
-            "0": "J3",
-            "1": "J4",
-            "2": "J5",
-            "3": "Alh",
-            "4": "Ij",
-            "5": "J1",
-            "6": "J2"
+            "0": "Jpl",
+            "1": "Jtat",
+            "2": "Jnne",
+            "3": "Jtan",
+            "4": "Alh",
+            "5": "Ijm",
+            "6": "Jmos"
         }
     },
     "decimal": "",

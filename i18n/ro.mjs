@@ -110,13 +110,13 @@ export default {
         "seconds": "Secunde",
         "unknown": "Necunoscut",
         "weekdays": {
-            "0": "Lun",
-            "1": "Mar",
-            "2": "Mie",
-            "3": "Joi",
-            "4": "Vin",
-            "5": "Sâm",
-            "6": "Dum"
+            "0": "Dum",
+            "1": "Lun",
+            "2": "Mar",
+            "3": "Mie",
+            "4": "Joi",
+            "5": "Vin",
+            "6": "Sâm"
         }
     },
     "decimal": "",
