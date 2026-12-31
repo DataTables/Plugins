@@ -9,14 +9,14 @@ This data type plug-in for DataTables adds ordering, search and rendering suppor
 To install with npm (substitute with your favorite package manager as you prefer):
 
 ```
-npm install datatables.net @datatables/datatype-ipaddress
+npm install datatables.net datatables.net-datatype-ipaddress
 ```
 
 Then in your Javascript file import both DataTables and this IP address data type plugin:
 
 ```js
 import DataTable from 'datatables.net';
-import '@datatables/datatype-ipaddress';
+import 'datatables.net-datatype-ipaddress';
 ```
 
 
