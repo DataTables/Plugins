@@ -203,7 +203,7 @@ DataTable.type('file-size', {
  * @param base 1024 (default, IEC: KiB/MiB/GiB) or 1000 (SI: KB/MB/GB)
  * @param precision Maximum decimal places for scaled units (default: 1)
  */
-export function render(base: 1024 | 1000 = 1024, precision: number = 1) {
+function render(base: 1024 | 1000 = 1024, precision: number = 1) {
 	return function (data: unknown, type: string) {
 		if (data === null || data === undefined || data === '') {
 			return type === 'sort' || type === 'type' ? -Infinity : '';
