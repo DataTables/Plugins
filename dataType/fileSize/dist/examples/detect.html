@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" href="https://datatables.net/media/images/favicon.ico" sizes="32x32">
+	<link rel="icon" href="https://datatables.net/media/images/favicon.svg" type="image/svg+xml">
+	<title>DataTables example - Detection</title>
+	<link rel="stylesheet" type="text/css" href="../../../../../../examples/resources/styles/syntax.css">
+	<link rel="stylesheet" type="text/css" href="../../../../../../examples/resources/demo.css">
+	<style type="text/css" class="init">
+	
+	</style>
+	<script type="text/javascript" language="javascript" src="../../../../../../examples/resources/syntax.js"></script>
+	<script type="text/javascript" language="javascript" src="../../../../../../examples/resources/demo.js"></script>
+	<script defer class="init">
+	dt_demo.init({
+		libs: {"targetFramework":"","js":["datatables","datatype-fileSize"],"css":["datatables"],"components":{"datatables":{"css":"../../../../../../css","js":"../../../../../../js","resolve":true},"autofill":{"css":"../../../../../../../extensions/AutoFill/css","js":"../../../../../../../extensions/AutoFill/js","resolve":true},"buttons":{"css":"../../../../../../../extensions/Buttons/css","js":"../../../../../../../extensions/Buttons/js","resolve":true},"cardview":{"css":"../../../../../../../extensions/CardView/css","js":"../../../../../../../extensions/CardView/js","resolve":true},"colreorder":{"css":"../../../../../../../extensions/ColReorder/css","js":"../../../../../../../extensions/ColReorder/js","resolve":true},"columncontrol":{"css":"../../../../../../../extensions/ColumnControl/css","js":"../../../../../../../extensions/ColumnControl/js","resolve":true},"editor":{"css":"../../../../../../../extensions/Editor/css","js":"../../../../../../../extensions/Editor/js","resolve":true},"fixedcolumns":{"css":"../../../../../../../extensions/FixedColumns/css","js":"../../../../../../../extensions/FixedColumns/js","resolve":true},"fixedheader":{"css":"../../../../../../../extensions/FixedHeader/css","js":"../../../../../../../extensions/FixedHeader/js","resolve":true},"keytable":{"css":"../../../../../../../extensions/KeyTable/css","js":"../../../../../../../extensions/KeyTable/js","resolve":true},"responsive":{"css":"../../../../../../../extensions/Responsive/css","js":"../../../../../../../extensions/Responsive/js","resolve":true},"rowgroup":{"css":"../../../../../../../extensions/RowGroup/css","js":"../../../../../../../extensions/RowGroup/js","resolve":true},"rowreorder":{"css":"../../../../../../../extensions/RowReorder/css","js":"../../../../../../../extensions/RowReorder/js","resolve":true},"scroller":{"css":"../../../../../../../extensions/Scroller/css","js":"../../../../../../../extensions/Scroller/js","resolve":true},"select":{"css":"../../../../../../../extensions/Select/css","js":"../../../../../../../extensions/Select/js","resolve":true},"searchbuilder":{"css":"../../../../../../../extensions/SearchBuilder/css","js":"../../../../../../../extensions/SearchBuilder/js","resolve":true},"searchpanes":{"css":"../../../../../../../extensions/SearchPanes/css","js":"../../../../../../../extensions/SearchPanes/js","resolve":true},"staterestore":{"css":"../../../../../../../extensions/StateRestore/css","js":"../../../../../../../extensions/StateRestore/js","resolve":true},"datetime":{"css":"../../../../../../../extensions/DateTime/css/dataTables.dateTime.css","js":"../../../../../../../extensions/DateTime/js/dataTables.dateTime.js"},"bootstrap":{"css":"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css","js":"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"},"bootstrap4":{"css":"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.css","js":"https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js|https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/js/bootstrap.min.js"},"bootstrap5":{"css":"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.8/css/bootstrap.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.8/js/bootstrap.bundle.min.js"},"bootstrap6":{"css":"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/6.0.0-alpha.2/css/bootstrap.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/6.0.0-alpha.2/js/bootstrap.bundle.min.js"},"bulma":{"css":"https://cdnjs.cloudflare.com/ajax/libs/bulma/1.0.4/css/bulma.min.css"},"foundation":{"css":"https://cdnjs.cloudflare.com/ajax/libs/foundation/6.4.3/css/foundation.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/foundation/6.4.3/js/foundation.min.js"},"jqueryui":{"css":"https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css","js":"https://code.jquery.com/ui/1.13.2/jquery-ui.js"},"material":{"css":"https://cdnjs.cloudflare.com/ajax/libs/material-components-web/14.0.0/material-components-web.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/material-components-web/14.0.0/material-components-web.min.js"},"semanticui":{"css":"https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.4/semantic.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.4/semantic.min.js"},"uikit":{"css":"https://cdnjs.cloudflare.com/ajax/libs/uikit/3.0.2/css/uikit.min.css","js":"https://cdnjs.cloudflare.com/ajax/libs/uikit/3.0.2/js/uikit.min.js"},"tailwindcss":{"css":"","js":"https://cdn.tailwindcss.com"},"font-awesome":{"css":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"},"world-flags-sprite":{"css":"https://cdn.jsdelivr.net/gh/lafeber/world-flags-sprite/stylesheets/flags32-both.css"},"demo":{"css":"../../../../../../examples/resources/demo.css","js":"../../../../../../examples/resources/demo.js"},"syntax":{"css":"../../../../../../examples/resources/styles/syntax.css","js":"../../../../../../examples/resources/syntax.js"},"buttons-html5":{"js":"../../../../../../../extensions/Buttons/js/buttons.html5.js"},"buttons-print":{"js":"../../../../../../../extensions/Buttons/js/buttons.print.js"},"buttons-colvis":{"js":"../../../../../../../extensions/Buttons/js/buttons.colVis.js"},"jquery":{"js":"https://code.jquery.com/jquery-3.7.1.js"},"jszip":{"js":"https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"},"pdfmake":{"js":"https://cdn.jsdelivr.net/npm/pdfmake@0.3.11/build/pdfmake.min.js"},"vfsfonts":{"js":"https://cdn.jsdelivr.net/npm/pdfmake@0.3.11/build/vfs_fonts.js"},"moment":{"js":"https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"},"luxon":{"js":"https://cdnjs.cloudflare.com/ajax/libs/luxon/3.6.1/luxon.min.js"},"sparkline":{"js":"https://cdn.jsdelivr.net/gh/fnando/sparkline/dist/sparkline.js"}}},
+		min: 0,
+		run: function () {
+				
+
+
+const fileDataStrings = [
+	{ name: 'README.txt',             type: 'Plain Text',   created: '2026-01-12', size: '840 B' },
+	{ name: 'empty.log',              type: 'Log File',     created: '2026-02-03', size: '0 B' },
+	{ name: 'q1-budget.xlsx',         type: 'Spreadsheet',  created: '2026-03-19', size: '14.2 KiB' },
+	{ name: 'architecture-spec.pdf',  type: 'Document',     created: '2026-04-08', size: '512 KiB' },
+	{ name: 'hero-banner.png',        type: 'Image',        created: '2026-05-22', size: '2.5 MiB' },
+	{ name: 'podcast-ep14.flac',      type: 'Audio',        created: '2026-06-11', size: '18.4 MiB' },
+	{ name: 'product-demo.mp4',       type: 'Video',        created: '2026-07-29', size: '750 MiB' },
+	{ name: 'ubuntu-26.04.iso',       type: 'Disk Image',   created: '2026-08-15', size: '1.8 GiB' },
+	{ name: 'prod-dump-2026.sql.gz',  type: 'Archive',      created: '2026-09-30', size: '42.5 GiB' },
+	{ name: 'raw-footage-vault.tar',  type: 'Archive',      created: '2026-11-04', size: '1.2 TiB' }
+];
+
+new DataTable('#example', {
+	data: fileDataStrings,
+	columns: [
+		{ data: 'name',    title: 'File Name' },
+		{ data: 'type',    title: 'Type' },
+		{ data: 'created', title: 'Created' },
+		{ data: 'size',    title: 'Size' }
+	]
+});
+
+
+
+		}
+	});
+	</script>
+</head>
+<body class="dt-example">
+	<div class="container">
+		<main>
+			<h1>DataTables example <span>Detection</span></h1>
+			<div class="info">
+				<p>This example demonstrates a DataTable being used with the file size data type plug-in, which provides DataTables with the ability to work with file size
+				data.</p>
+				<p>In this case, the source data contains file sizes which are already formatted. DataTables will see that and provide correct ordering and filtering operations
+				for the the data.</p>
+			</div>
+			<div class="demo-html">
+				<table id="example" class="display"></table>
+			</div>
+			<ul class="dt-tabs">
+				<li class="active">JavaScript</li>
+				<li>HTML</li>
+				<li>CSS</li>
+				<li>Ajax</li>
+				<li>Server-side script</li>
+			</ul>
+			<div class="dt-tabs">
+				<div class="js">
+					<p>The JavaScript shown below is used to initialise the table shown in this example:</p>
+					<div id="js">
+						<code class="multiline language-js">const fileDataStrings = [
+	{ name: &#039;README.txt&#039;,             type: &#039;Plain Text&#039;,   created: &#039;2026-01-12&#039;, size: &#039;840 B&#039; },
+	{ name: &#039;empty.log&#039;,              type: &#039;Log File&#039;,     created: &#039;2026-02-03&#039;, size: &#039;0 B&#039; },
+	{ name: &#039;q1-budget.xlsx&#039;,         type: &#039;Spreadsheet&#039;,  created: &#039;2026-03-19&#039;, size: &#039;14.2 KiB&#039; },
+	{ name: &#039;architecture-spec.pdf&#039;,  type: &#039;Document&#039;,     created: &#039;2026-04-08&#039;, size: &#039;512 KiB&#039; },
+	{ name: &#039;hero-banner.png&#039;,        type: &#039;Image&#039;,        created: &#039;2026-05-22&#039;, size: &#039;2.5 MiB&#039; },
+	{ name: &#039;podcast-ep14.flac&#039;,      type: &#039;Audio&#039;,        created: &#039;2026-06-11&#039;, size: &#039;18.4 MiB&#039; },
+	{ name: &#039;product-demo.mp4&#039;,       type: &#039;Video&#039;,        created: &#039;2026-07-29&#039;, size: &#039;750 MiB&#039; },
+	{ name: &#039;ubuntu-26.04.iso&#039;,       type: &#039;Disk Image&#039;,   created: &#039;2026-08-15&#039;, size: &#039;1.8 GiB&#039; },
+	{ name: &#039;prod-dump-2026.sql.gz&#039;,  type: &#039;Archive&#039;,      created: &#039;2026-09-30&#039;, size: &#039;42.5 GiB&#039; },
+	{ name: &#039;raw-footage-vault.tar&#039;,  type: &#039;Archive&#039;,      created: &#039;2026-11-04&#039;, size: &#039;1.2 TiB&#039; }
+];
+
+new DataTable(&#039;#example&#039;, {
+	data: fileDataStrings,
+	columns: [
+		{ data: &#039;name&#039;,    title: &#039;File Name&#039; },
+		{ data: &#039;type&#039;,    title: &#039;Type&#039; },
+		{ data: &#039;created&#039;, title: &#039;Created&#039; },
+		{ data: &#039;size&#039;,    title: &#039;Size&#039; }
+	]
+});</code>
+					</div>
+					<p>In addition to the above code, the following JavaScript library files are loaded for use in this example:</p>
+					<ul id="js-lib-files"></ul>
+				</div>
+				<div class="html">
+					<p>The HTML shown below is the raw HTML table element, before it has been enhanced by DataTables:</p>
+				</div>
+				<div class="css">
+					<div>
+						<p>This example uses a little bit of additional CSS beyond what is loaded from the library files (below), in order to correctly display the table. The
+						additional CSS used is shown below:</p><code class="multiline language-css"></code>
+					</div>
+					<p>The following CSS library files are loaded for use in this example to provide the styling of the table:</p>
+					<ul id="css-lib-files"></ul>
+				</div>
+				<div class="ajax">
+					<p>This table loads data by Ajax. The latest data that has been loaded is shown below. This data will update automatically as any additional data is
+					loaded.</p>
+				</div>
+				<div class="php">
+					<p>The script used to perform the server-side processing for this table is shown below. Please note that this is just an example script using PHP. Server-side
+					processing scripts can be written in any language, using <a href="//datatables.net/manual/server-side">the protocol described in the DataTables
+					documentation</a>.</p>
+				</div>
+			</div>
+		</main>
+	</div>
+	<section>
+		<div class="footer">
+			<div class="gradient"></div>
+			<div class="liner">
+				<h2>Other examples</h2>
+				<div class="toc">
+					<div class="toc-group">
+						<h3><a href="./index.html">Examples</a></h3>
+						<ul class="toc active">
+							<li class="active">
+								<a href="./detect.html">Detection</a>
+							</li>
+							<li>
+								<a href="./render.html">Rendering (IEC)</a>
+							</li>
+							<li>
+								<a href="./render-si.xml.html">Rendering (SI)</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="epilogue">
+					<p>Please refer to the <a href="https://www.datatables.net">DataTables documentation</a> for full information about its API properties and methods.<br>
+					Additionally, there are a wide range of <a href="https://www.datatables.net/extensions">extensions</a> and <a href=
+					"https://www.datatables.net/plug-ins">plug-ins</a> which extend the capabilities of DataTables.</p>
+					<p class="copyright">DataTables designed and created by <a href="https://www.sprymedia.co.uk">SpryMedia Ltd</a> © 2007-2027<br>
+					DataTables is licensed under the <a href="https://www.datatables.net/mit">MIT license</a>.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+</body>
+</html>

@@ -2,15 +2,15 @@
 	"name": "datatables.net-datatype-ipaddress",
 	"version": "1.0.0",
 	"description": "DataTables data type: IP addresses",
-    "main": "./dist/dataTables.ipaddress.js",
-    "module": "./dist/dataTables.ipaddress.mjs",
-    "types": "./dist/dataTables.ipaddress.d.ts",
+    "main": "./dist/dataTables.ipAddress.js",
+    "module": "./dist/dataTables.ipAddress.mjs",
+    "types": "./dist/dataTables.ipAddress.d.ts",
     "exports": {
         ".": {
-            "types": "./dist/dataTables.ipaddress.d.ts",
-            "import": "./dist/dataTables.ipaddress.mjs",
-            "require": "./dist/dataTables.ipaddress.js",
-            "default": "./dist/dataTables.ipaddress.mjs"
+            "types": "./dist/dataTables.ipAddress.d.ts",
+            "import": "./dist/dataTables.ipAddress.mjs",
+            "require": "./dist/dataTables.ipAddress.js",
+            "default": "./dist/dataTables.ipAddress.mjs"
         },
         "./package.json": "./package.json"
     },

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="2" table-type="empty">
+
+<title>Rendering (IEC)</title>
+
+<css lib="datatables"/>
+<js lib="datatables datatype-fileSize">
+<![CDATA[
+
+const fileDataNumeric = [
+	{ name: 'README.txt',             type: 'Plain Text',   created: '2026-01-12', size: 840 },
+	{ name: 'empty.log',              type: 'Log File',     created: '2026-02-03', size: 0 },
+	{ name: 'q1-budget.xlsx',         type: 'Spreadsheet',  created: '2026-03-19', size: 14541 },
+	{ name: 'architecture-spec.pdf',  type: 'Document',     created: '2026-04-08', size: 524288 },
+	{ name: 'hero-banner.png',        type: 'Image',        created: '2026-05-22', size: 2621440 },
+	{ name: 'podcast-ep14.flac',      type: 'Audio',        created: '2026-06-11', size: 19293798 },
+	{ name: 'product-demo.mp4',       type: 'Video',        created: '2026-07-29', size: 786432000 },
+	{ name: 'ubuntu-26.04.iso',       type: 'Disk Image',   created: '2026-08-15', size: 1932735283 },
+	{ name: 'prod-dump-2026.sql.gz',  type: 'Archive',      created: '2026-09-30', size: 45634027520 },
+	{ name: 'raw-footage-vault.tar',  type: 'Archive',      created: '2026-11-04', size: 1319413953331 }
+];
+
+new DataTable('#files-numeric', {
+	data: fileDataNumeric,
+	columns: [
+		{ data: 'name',    title: 'File Name' },
+		{ data: 'type',    title: 'Type' },
+		{ data: 'created', title: 'Created' },
+		{ data: 'size',    title: 'Size', render: DataTable.render.fileSize() }
+	]
+});
+]]>
+</js>
+<info><![CDATA[
+
+This example demonstrates the `DataTable.render.fileSize()` rendering function that is made available by the file size data type plugin for DataTables. It will take number values, rendering them for human readable display in the table. The resulting data is sortable and searchable.
+
+]]></info>
+
+</dt-example>

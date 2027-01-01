@@ -1,0 +1,43 @@
+{
+	"name": "datatables.net-datatype-fileSize",
+	"version": "1.0.0",
+	"description": "DataTables data type: IP addresses",
+    "main": "./dist/dataTables.fileSize.js",
+    "module": "./dist/dataTables.fileSize.mjs",
+    "types": "./dist/dataTables.fileSize.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/dataTables.fileSize.d.ts",
+            "import": "./dist/dataTables.fileSize.mjs",
+            "require": "./dist/dataTables.fileSize.js",
+            "default": "./dist/dataTables.fileSize.mjs"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true,
+    "files": [
+        "dist/*.css",
+        "dist/*.js",
+        "dist/*.mjs",
+        "dist/*.d.ts"
+    ],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DataTables/Plugins.git"
+	},
+	"keywords": [
+		"DataTables",
+		"plugins",
+		"datatype",
+		"fileSize"
+	],
+	"author": "SpryMedia Ltd",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://datatables.net/forums"
+	},
+	"homepage": "https://datatables.net",
+	"dependencies": {
+		"datatables.net": "^3.0.0-0"
+	}
+}

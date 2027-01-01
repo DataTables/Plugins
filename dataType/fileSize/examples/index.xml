@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="0" table-type="empty">
+
+<title>File sizes</title>
+
+<js lib="datatables"/>
+<info><![CDATA[
+
+The file size data type plug-in provides DataTables with the ability to operate correctly with file sizes (both IEC and SI), providing ordering, search and rendering options.
+
+]]></info>
+
+</dt-example>
