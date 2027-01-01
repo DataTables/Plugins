@@ -1,7 +1,7 @@
 {
 	"name": "datatables.net-datatype-fileSize",
 	"version": "1.0.0",
-	"description": "DataTables data type: IP addresses",
+	"description": "DataTables data type: file sizes",
     "main": "./dist/dataTables.fileSize.js",
     "module": "./dist/dataTables.fileSize.mjs",
     "types": "./dist/dataTables.fileSize.d.ts",

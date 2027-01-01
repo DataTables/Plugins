@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="2" table-type="empty">
+
+<title>Rendering</title>
+
+<css lib="datatables"/>
+<js lib="datatables datatype-latLng">
+<![CDATA[
+
+const officeDataObjects = [
+	{ city: 'Edinburgh',     country: 'United Kingdom', region: 'Europe',        coords: { lat: 55.9533,  lng: -3.1883 } },
+	{ city: 'London',        country: 'United Kingdom', region: 'Europe',        coords: { lat: 51.5072,  lng: -0.1276 } },
+	{ city: 'New York',      country: 'United States',  region: 'North America', coords: { lat: 40.7128,  lng: -74.0060 } },
+	{ city: 'San Francisco', country: 'United States',  region: 'North America', coords: { lat: 37.7749,  lng: -122.4194 } },
+	{ city: 'Singapore',     country: 'Singapore',      region: 'Asia',          coords: { lat: 1.3521,   lng: 103.8198 } },
+	{ city: 'Sydney',        country: 'Australia',      region: 'Oceania',       coords: { lat: -33.8688, lng: 151.2093 } },
+	{ city: 'Tokyo',         country: 'Japan',          region: 'Asia',          coords: { lat: 35.6762,  lng: 139.6503 } }
+];
+
+new DataTable('#example', {
+	data: officeDataObjects,
+	columns: [
+		{ data: 'city',    title: 'Office' },
+		{ data: 'country', title: 'Country' },
+		{ data: 'region',  title: 'Region' },
+		{
+			data: 'coords',
+			title: 'Coordinates',
+			render: DataTable.render.latLng('dms', true)
+		}
+	]
+});
+
+]]>
+</js>
+<info><![CDATA[
+
+This example demonstrates the `DataTable.render.latLng()` rendering function that is made available by the `latLng` data type plugin for DataTables.
+
+It will take coordinate values and render them for human readable display in the table. The resulting data is sortable and searchable. Additionally, in this case, it demonstrates the ability to display the data in Degrees, Minutes and Seconds (DMS) format, and also (optionally) to link the displayed data to OpenStreetMap for the coordinate specified.
+
+]]></info>
+
+</dt-example>

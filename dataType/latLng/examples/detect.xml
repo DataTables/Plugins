@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example order="1" table-type="empty">
+
+<title>Detection</title>
+
+<css lib="datatables"/>
+<js lib="datatables datatype-latLng">
+<![CDATA[
+
+const officeDataStrings = [
+	{ city: 'Edinburgh',     country: 'United Kingdom', region: 'Europe',        coords: '55.9533, -3.1883' },
+	{ city: 'London',        country: 'United Kingdom', region: 'Europe',        coords: '51.5072, -0.1276' },
+	{ city: 'New York',      country: 'United States',  region: 'North America', coords: '40.7128, -74.0060' },
+	{ city: 'San Francisco', country: 'United States',  region: 'North America', coords: '37.7749, -122.4194' },
+	{ city: 'Singapore',     country: 'Singapore',      region: 'Asia',          coords: '1.3521, 103.8198' },
+	{ city: 'Sydney',        country: 'Australia',      region: 'Oceania',       coords: '-33.8688, 151.2093' },
+	{ city: 'Tokyo',         country: 'Japan',          region: 'Asia',          coords: '35.6762, 139.6503' }
+];
+
+new DataTable('#example', {
+	autoRender: true,
+	data: officeDataStrings,
+	columns: [
+		{ data: 'city',    title: 'Office' },
+		{ data: 'country', title: 'Country' },
+		{ data: 'region',  title: 'Region' },
+		{ data: 'coords',  title: 'Coordinates' }
+	]
+});
+
+]]>
+</js>
+<info><![CDATA[
+
+This example demonstrates a DataTable being used with the `latLng` data type plug-in, which provides DataTables with the ability to work with latitude and longitude data.
+
+In this case, the source data contains a `coords` parameter which is detected as such, and automatically rendered in hemisphere form.
+
+]]></info>
+
+</dt-example>

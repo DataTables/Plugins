@@ -1,0 +1,44 @@
+{
+	"name": "datatables.net-datatype-latLng",
+	"version": "1.0.0",
+	"description": "DataTables data type: latitude and longitude",
+    "main": "./dist/dataTables.latLng.js",
+    "module": "./dist/dataTables.latLng.mjs",
+    "types": "./dist/dataTables.latLng.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/dataTables.latLng.d.ts",
+            "import": "./dist/dataTables.latLng.mjs",
+            "require": "./dist/dataTables.latLng.js",
+            "default": "./dist/dataTables.latLng.mjs"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true,
+    "files": [
+        "dist/*.css",
+        "dist/*.js",
+        "dist/*.mjs",
+        "dist/*.d.ts"
+    ],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DataTables/Plugins.git"
+	},
+	"keywords": [
+		"DataTables",
+		"plugins",
+		"datatype",
+		"latitude",
+		"longitude"
+	],
+	"author": "SpryMedia Ltd",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://datatables.net/forums"
+	},
+	"homepage": "https://datatables.net",
+	"dependencies": {
+		"datatables.net": "^3.0.0-0"
+	}
+}
