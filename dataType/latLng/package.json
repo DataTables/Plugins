@@ -1,5 +1,5 @@
 {
-	"name": "datatables.net-datatype-latLng",
+	"name": "datatables.net-datatype-latlng",
 	"version": "1.0.0",
 	"description": "DataTables data type: latitude and longitude",
     "main": "./dist/dataTables.latLng.js",

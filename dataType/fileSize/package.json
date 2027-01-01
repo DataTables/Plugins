@@ -1,5 +1,5 @@
 {
-	"name": "datatables.net-datatype-fileSize",
+	"name": "datatables.net-datatype-filesize",
 	"version": "1.0.0",
 	"description": "DataTables data type: file sizes",
     "main": "./dist/dataTables.fileSize.js",
