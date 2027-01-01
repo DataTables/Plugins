@@ -2,10 +2,19 @@
 	"name": "datatables.net-datatype-ipaddress",
 	"version": "1.0.0",
 	"description": "DataTables data type: IP addresses",
-    "main": "dist/dataTables.ipaddress.js",
-    "module": "dist/dataTables.ipaddress.mjs",
-    "style": "dist/dataTables.ipaddress.css",
-    "types": "dist/dataTables.ipaddress.d.ts",
+    "main": "./dist/dataTables.ipaddress.js",
+    "module": "./dist/dataTables.ipaddress.mjs",
+    "types": "./dist/dataTables.ipaddress.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/dataTables.ipaddress.d.ts",
+            "import": "./dist/dataTables.ipaddress.mjs",
+            "require": "./dist/dataTables.ipaddress.js",
+            "default": "./dist/dataTables.ipaddress.mjs"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true,
     "files": [
         "dist/*.css",
         "dist/*.js",
@@ -18,7 +27,9 @@
 	},
 	"keywords": [
 		"DataTables",
-		"plugins"
+		"plugins",
+		"datatype",
+		"ipaddress"
 	],
 	"author": "SpryMedia Ltd",
 	"license": "MIT",
